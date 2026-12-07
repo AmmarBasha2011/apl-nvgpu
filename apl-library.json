@@ -1,0 +1,20 @@
+{
+  "name": "nvgpu",
+  "package": "nvgpu",
+  "version": "1.0.0",
+  "title": "مكتبة nvgpu — مكتبة nvgpu للغة APL للغة APL",
+  "description": "مكتبة nvgpu للغة APL. كلمات عربية للغة APL تلف حزمة nvgpu.",
+  "entry": "nvgpu_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "nvgpu"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "nvgpu"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-nvgpu"
+}
