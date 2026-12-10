@@ -3,7 +3,7 @@
  "package": "nvgpu",
  "version": "1.0.0",
  "title": "مكتبة nvgpu للغة APL",
- "description": "مكتبة nvgpu للغة APL. كلمات عربية للغة APL تلف حزمة nvgpu.",
+ "description": "متابعة كروت NVIDIA بأسماء عربية: القائمة والحالة واستخدام الذاكرة.",
  "entry": "nvgpu_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
